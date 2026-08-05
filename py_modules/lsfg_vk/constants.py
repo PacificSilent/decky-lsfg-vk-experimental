@@ -14,7 +14,7 @@ CONFIG_FILENAME = "conf.toml"
 # Bundled upstream payload names
 LIB_FILENAME = "liblsfg-vk-layer.so"
 JSON_FILENAME = "VkLayer_LSFGVK_frame_generation.json"
-ARCHIVE_FILENAME = "lsfg-vk-2.0.0-dev28-linux.tar.xz"
+ARCHIVE_FILENAME = "lsfg-vk-2.0.0-dev28-mipclamp-linux.tar.xz"
 CLI_FILENAME = "lsfg-vk-cli"
 CLI_DIR = f"{EXPERIMENTAL_ROOT}/bin"
 

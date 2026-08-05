@@ -8,6 +8,10 @@
 > plugin. It packages the reviewed `v2.0.0-dev28` prerelease of [lsfg-vk](https://github.com/PancakeTAS/lsfg-vk). It is
 > independently developed and not officially supported by the creators of Lossless Scaling or lsfg-vk.
 
+> **Patched payload:** The bundled lsfg-vk build is upstream `v2.0.0-dev28` with one fix applied on top, so that Switch
+> emulators stop crashing on launch. See [PancakeTAS/lsfg-vk#544](https://github.com/PancakeTAS/lsfg-vk/pull/544) for the
+> fix and [UPSTREAM_LSFGVK.md](UPSTREAM_LSFGVK.md) for the full details and the modified source.
+
 ## What is this?
 
 A Decky plugin that installs and configures a pinned experimental [lsfg-vk](https://github.com/PancakeTAS/lsfg-vk)
