@@ -47,18 +47,18 @@
   "remote_binary_bundling": true,
   "remote_binary": [
     {
-      "name": "lsfg-vk-2.0.0-dev28-experimental.3-linux.tar.xz",
-      "version": "2.0.0-dev28-experimental.3",
+      "name": "lsfg-vk-2.0.0-dev28-experimental.6-multoff.1-linux.tar.xz",
+      "version": "2.0.0-dev28-experimental.6-multoff.1",
       "lineage_version": "2.0.0-dev28",
-      "source_repository": "https://github.com/eugeniosegala/lsfg-vk-experimental",
-      "release_tag": "v2.0.0-dev28-experimental.3",
-      "source_commit": "431c2f9395885ed9891443d7b1fc5dc4f4e15b14",
-      "url": "https://github.com/eugeniosegala/lsfg-vk-experimental/releases/download/v2.0.0-dev28-experimental.3/lsfg-vk-2.0.0-dev28-experimental.3-linux.tar.xz",
-      "sha256hash": "6b0667b6118c935d0642b312e80d7573b43084e44dbf195f765bd7ecf6471bb8",
+      "source_repository": "https://github.com/PacificSilent/lsfg-vk",
+      "release_tag": "v2.0.0-dev28-experimental.6-multoff.1",
+      "source_commit": "c9aff3908fff77be67fed0eec382607e18713ebf",
+      "url": "https://github.com/PacificSilent/lsfg-vk/releases/download/v2.0.0-dev28-experimental.6-multoff.1/lsfg-vk-2.0.0-dev28-experimental.6-multoff.1-linux.tar.xz",
+      "sha256hash": "1e53297337eb28e625a30480ecb15da954a1b8eb56eb1a90c39bbe291953af97",
       "flatpak_bundle": {
-        "name": "lsfg-vk-2.0.0-dev28-experimental.3-flatpaks.tar.xz",
-        "url": "https://github.com/eugeniosegala/lsfg-vk-experimental/releases/download/v2.0.0-dev28-experimental.3/lsfg-vk-2.0.0-dev28-experimental.3-flatpaks.tar.xz",
-        "sha256hash": "cf8cfb1a43fecf789a0d3c08529a97524d63545a7e8ba1210b3d289297195748"
+        "name": "lsfg-vk-2.0.0-dev28-experimental.6-multoff.1-flatpaks.tar.xz",
+        "url": "https://github.com/PacificSilent/lsfg-vk/releases/download/v2.0.0-dev28-experimental.6-multoff.1/lsfg-vk-2.0.0-dev28-experimental.6-multoff.1-flatpaks.tar.xz",
+        "sha256hash": "50fb886a01ddd8737d3b698214491f7dcddcb1d85f6af47deb39ccdb4f40d429"
       }
     }
   ],
