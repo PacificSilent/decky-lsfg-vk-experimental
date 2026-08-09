@@ -52,7 +52,7 @@ class ConfigurationData(TypedDict):
 def get_script_parsing_logic():
     """Return the script parsing logic as a callable"""
     def parse_script_values(lines):
-        script_values = {}
+        script_values = {"enable_wsi": True}
         for line in lines:
             line = line.strip()
             if not line or line.startswith("#") or not line.startswith("export "):

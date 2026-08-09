@@ -54,6 +54,21 @@ def generate_typed_dict() -> str:
     return "\n".join(lines)
 
 
+def generate_script_parsing_defaults() -> str:
+    """Generate seed values applied before a launch script is parsed.
+
+    Only needed for fields whose "unset" state is not the schema default.
+
+    enable_wsi is stored only in the launch script, and an enabled toggle
+    writes no export at all so the game inherits the session value. Absence
+    therefore means enabled, not unconfigured. Without this seed the toggle
+    reads back as the schema default (off) and the next write emits
+    ENABLE_GAMESCOPE_WSI=0, disabling the layer for real. The schema default
+    still applies when no launch script exists at all.
+    """
+    return '        script_values = {"enable_wsi": True}'
+
+
 def generate_script_parsing() -> str:
     """Generate script content parsing logic"""
     lines = []
@@ -129,6 +144,10 @@ def generate_script_generation() -> str:
                 lines.append(f'            lines.append("export {env_var}=0")')
             elif field_name == "enable_wsi":
                 # Special case: enable_wsi=False should export ENABLE_GAMESCOPE_WSI=0.
+                # Enabled deliberately exports nothing so the game inherits the
+                # session value; Gamescope sets ENABLE_GAMESCOPE_WSI=1 itself in Game
+                # Mode. Forcing =1 here would also load the layer in Desktop Mode and
+                # for Heroic games running outside Gamescope.
                 # Do not set DXVK_HDR: HDR is not currently available.
                 lines.append(f'        if not config.get("{field_name}", False):')
                 lines.append(f'            lines.append("export {env_var}=0")')
@@ -194,7 +213,7 @@ def generate_complete_schema_file() -> str:
         'def get_script_parsing_logic():',
         '    """Return the script parsing logic as a callable"""',
         '    def parse_script_values(lines):', 
-        '        script_values = {}',
+        f'{generate_script_parsing_defaults()}',
         '        for line in lines:',
         '            line = line.strip()',
         '            if not line or line.startswith("#") or not line.startswith("export "):',
